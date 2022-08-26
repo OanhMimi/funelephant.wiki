@@ -6,6 +6,13 @@ Funelephant, a Drunkelephant clone, is a website that sells natural skincare, ha
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in 
 ## 3. Side Bar (09/07/2022, 1 day) 
+* show the homepage
+* show the collection of items available to purchase
+* gifts/kits/gift cards
+* drunk life page colorful quotes and pictures
+* philosophy/about me
+* smoothie glossary
+* the drunk mag
 ## 4. Cart (09/08/2022, 1 days)
 * Logged in users can add items to cart
 * Logged in users can view items in their cart
