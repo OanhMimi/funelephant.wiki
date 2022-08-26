@@ -1,1 +1,1 @@
-Funelephant is a clone of Drunkelephant, designed to mimick the same functionality and design as Drunkelephant
+Funelephant, a Drunkelephant clone, is a website that sells natural skincare, haircare, and bodycare products. 
