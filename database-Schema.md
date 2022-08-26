@@ -51,3 +51,14 @@
 | user_id      | integer   | not null, unique      |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
+
+## Payment Details
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | not null, primary key |
+| product name | string    | not null, unique      |
+| balance      | integer   | not null              |
+| payment type | string    | not null              |
+| user_id      | integer   | not null, unique      |
+| created_at   | datetime  | not null              |
+| updated_at   | datetime  | not null              |
