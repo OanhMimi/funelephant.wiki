@@ -1,0 +1,1 @@
+Funelephant is a clone of Drunkelephant, designed to mimick the same functionality and design as Drunkelephant
