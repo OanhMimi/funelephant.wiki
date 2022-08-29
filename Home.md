@@ -1,6 +1,8 @@
-[Funelephant Live](https://github.com/OanhMimi/funelephant/wiki)Welcome to the funelephant wiki!
+Welcome to the funelephant wiki!
 
 #funelephant proposal
+
+[Funelephant Live](https://github.com/OanhMimi/funelephant/wiki)
 
 * [MVP List](https://github.com/OanhMimi/funelephant/wiki/MVP-List)
 * [Schema](https://github.com/OanhMimi/funelephant/wiki/database-Schema)
