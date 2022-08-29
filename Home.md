@@ -1,4 +1,4 @@
-Welcome to the funelephant wiki!
+[Funelephant Live](https://github.com/OanhMimi/funelephant/wiki)Welcome to the funelephant wiki!
 
 #funelephant proposal
 
