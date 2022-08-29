@@ -66,8 +66,8 @@
   errors: {
     login: ["Incorrect username/password combination"],
     userForm: ["username or password is invalid"],
-    paymentForm: ["Payment details are invalid'],
-    cartForm: ["Unable to add item to cart"]
+    paymentForm: ["Payment details are invalid"],
+    cartForm: ["unable to add item to cart"]
   },
   session: { currentUserId: 1 }
 }
