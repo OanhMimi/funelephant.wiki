@@ -32,9 +32,9 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
-*session_id is indexed 
-*belongs to product
-*belongs to session
+* session_id is indexed 
+* belongs to product
+* belongs to session
 
 ## Shopping session
 | column name | data type | details                   |
@@ -45,9 +45,9 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
-*index on user_id
-*user_id references user
-*belongs to user
+* index on user_id
+* user_id references user
+* belongs to user
 
 ## Product
 | column name | data type | details               |
@@ -59,8 +59,8 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-*name, unique: true
-*has one cart_item
+* name, unique: true
+* has one cart_item
 
 ## Comments 
 | column name  | data type | details               |
@@ -74,8 +74,8 @@
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
 
-*product_name, unique: true
-*belongs to user
+* product_name, unique: true
+* belongs to user
 
 ## Payment Details
 | column name  | data type | details               |
@@ -88,6 +88,6 @@
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
 
-*product_name, unique: true
-*user_id references user
-*belongs to user
+* product_name, unique: true
+* user_id references user
+* belongs to user
