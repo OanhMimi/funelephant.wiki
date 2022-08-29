@@ -1,3 +1,9 @@
 Welcome to the funelephant wiki!
 
 #funelephant proposal
+
+* [MVP List](https://github.com/OanhMimi/funelephant/wiki/MVP-List)
+* [Schema](https://github.com/OanhMimi/funelephant/wiki/database-Schema)
+* [Sample State](https://github.com/OanhMimi/funelephant/wiki/Sample-State)
+* [Frontend routes and components](https://github.com/OanhMimi/funelephant/wiki/Frontend-Routes-and-Components)
+* [Backend Routes](https://github.com/OanhMimi/funelephant/wiki/Backend-Routes)
