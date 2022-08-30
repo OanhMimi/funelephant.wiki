@@ -1,12 +1,17 @@
+## Front Page
 * /
 > * Splash
+* /collections
+> * CollectionIndex
+> * CollectionIndexItem
+
+## When logged Out/Not Signed up
 * /login
 > * SessionForm
 * /signup
 > * SessionForm
-* /collections
-> * CollectionIndex
-> * CollectionIndexItem
+
+## When logged In 
 * /users/:userId
 > * Profile
 * CartIndex
