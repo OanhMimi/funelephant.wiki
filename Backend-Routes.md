@@ -20,3 +20,5 @@
 
 #### cart items
 * GET /api/cartItems - returns all cartItems
+* DELETE /api/cartItems/:id - remove a cartItem
+
