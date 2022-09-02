@@ -26,7 +26,7 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| session_id  | integer   | not null, indexed, unique |
+| user_id     | integer   | not null, indexed, unique |
 | product_id  | integer   | not null                  |
 | quantity    | integer   | not null                  |
 | created_at  | datetime  | not null                  |
@@ -36,18 +36,6 @@
 * belongs to product
 * belongs to session
 
-## Shopping session
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| user_id     | integer   | not null, indexed, foreign key |
-| total       | float     | not null                  |
-| created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
-
-* index on user_id
-* user_id references user
-* belongs to user
 
 ## Product
 | column name | data type | details               |
